@@ -563,6 +563,7 @@ def message():
 @api.route("/api/profile", methods=["GET"])
 @jwt_required()
 def profile_get():
+    print("回傳Google個人檔案資料")
     decrypt = get_jwt_identity()
     try:
         query_member_id = int(request.args.get("member", 0))

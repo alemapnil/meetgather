@@ -46,6 +46,7 @@ async function profile() {
     let member_shot = parseInt(
       document.querySelector('.shot').getAttribute('member_id'),
     )
+    console.log(`/api/profile?member=${member_url}, ${access_token}`)
     // document.body.style.backgroundColor = '#F5F5F5' //背景色調整
     await fetch(`/api/profile?member=${member_url}`, {
       headers: { Authorization: `Bearer ${access_token}` },
