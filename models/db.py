@@ -314,8 +314,11 @@ class Members:
             return data
 
     def profile(self, query_member_id):
+        print('REDISHOST是',os.getenv("REDISHOST"))
         r = Redis_link()
+        print('r是',r)
         redisData = r.getData(query_member_id)
+        print('redisData是',redisData)
         if "ok" in redisData:
             return redisData
 

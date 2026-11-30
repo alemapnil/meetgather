@@ -574,7 +574,7 @@ def profile_get():
         member = db.Members(
             decrypt["email"], decrypt["name"], decrypt["picture"]
         )  # 實例化
-        print('member是',member)
+        print('member是',member,'query_member_id是',query_member_id)
         result = member.profile(query_member_id)
         print('result是',result)
         return jsonify(result)
