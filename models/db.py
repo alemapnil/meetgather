@@ -316,12 +316,11 @@ class Members:
     def profile(self, query_member_id):
         print('REDISHOST是',os.getenv("REDISHOST"))
         r = Redis_link()
-        print('r是',r)
         redisData = r.getData(query_member_id)
         print('redisData是',redisData)
-        if "ok" in redisData:
-            return redisData
 
+        if "ok" in redisData:  #redis中有此會員ID
+            return redisData
         try:  # DATABASE
             crud = 0
             CN1 = pool.get_connection()  # get a connection with pool.
