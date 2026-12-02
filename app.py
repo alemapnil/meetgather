@@ -253,8 +253,5 @@ def authorize():
         return "db.Members.login error"
 
 
-# app.run(port=2000)
-
-app.run(host="0.0.0.0", port=2000)
-
-db.pool._remove_connections()
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=2000)
