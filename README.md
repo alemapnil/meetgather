@@ -40,6 +40,8 @@ Most importantly, I’d like to showcase my full-stack developing skills and pro
   Produce a limited token when an user login, which is a credential for server to identify the user
 - ###### Nginx
   Utilize a reverse proxy to conceal IP address of the web with a domain name
+- ###### WSGI Server
+  Gunicorn handles multiple incoming requests in a production environment by managing multiple worker processes and threads to serve Flask applications concurrently.
 - ###### Domain Name
   Create a domain name, meetgather.site, on GoDaddy and connecting it with IP address of _Meetgather_
 - ###### SSL certificate
