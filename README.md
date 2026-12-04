@@ -164,7 +164,7 @@ listen 80;
 server_name meetgather.site;
 client_max_body_size 4M;
 location / {
-	proxy_pass	http://elastic IP:2000/;
+	proxy_pass	http://127.0.0.1:2000/;
  	proxy_redirect	off;
   	proxy_set_header   Host			$host;
   	proxy_set_header   X-Real-IP		$remote_addr;
