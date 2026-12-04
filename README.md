@@ -207,7 +207,7 @@ sudo certbot --nginx
 ```
 
 ## AWS Frame
-![frame](https://github.com/user-attachments/assets/536960f5-b7d2-4c5e-99e8-c72bcead4630)
+![frame](https://bucketfromaws.s3.us-east-1.amazonaws.com/github/diagram.png)
 ## How to Use the Web?
 
 https://github.com/alemapnil/meetgather/assets/52197443/ef1e1834-aea8-4a5e-a7ca-1b3f89d04c64
